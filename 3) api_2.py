@@ -1,5 +1,5 @@
 ## fastapi dev api_2.py -- here dev means we are opening in development moe. 
-## api_2 is the file name that fastapi is trying tor run. N
+## api_2 is the file name that fastapi is trying tor run. 
 from typing import Annotated
 from fastapi import FastAPI, HTTPException, Path, Query
 
